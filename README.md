@@ -57,8 +57,6 @@ Run the notebook cells in order. Internet access is required to retrieve the dat
 
 The final model has modest predictive performance and correctly classified none of the three class-4 test samples. The original workflow used full-dataset exploratory analysis and preprocessing before splitting, which introduces leakage risks. The reported test set was also used to compare experimental stages, so an independent evaluation is needed. Future work should fit preprocessing within training folds, use independent validation, and investigate cost-sensitive methods and larger datasets.
 
-This project is for academic purposes and is not a clinically validated diagnostic tool.
-
 ## References
 
 - [UCI Heart Disease dataset](https://archive.ics.uci.edu/dataset/45/heart+disease)
